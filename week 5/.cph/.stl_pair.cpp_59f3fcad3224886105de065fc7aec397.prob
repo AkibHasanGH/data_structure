@@ -1,0 +1,1 @@
+{"name":"Local: stl_pair","url":"f:\\Data Structure\\week 5\\stl_pair.cpp","tests":[{"id":1754084828405,"input":"5\n1 2\n1 2\n3 4\n4 5\n6 5","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Data Structure\\week 5\\stl_pair.cpp","group":"local","local":true}

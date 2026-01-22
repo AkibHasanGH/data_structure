@@ -1,0 +1,1 @@
+{"name":"Local: insert_max_heap","url":"f:\\Data Structure\\week_6\\insert_max_heap.cpp","tests":[{"id":1754535851501,"input":"6\n26 23 24 10 15 23\n23","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Data Structure\\week_6\\insert_max_heap.cpp","group":"local","local":true}

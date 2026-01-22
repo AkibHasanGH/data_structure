@@ -1,0 +1,1 @@
+{"name":"Local: insert_or_invalid","url":"f:\\Data Structure\\Data structure week 2\\insert_or_invalid.cpp","tests":[{"id":1751738875205,"input":"4\n0 10\n1 45\n1 46\n2 2\n","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Data Structure\\Data structure week 2\\insert_or_invalid.cpp","group":"local","local":true}

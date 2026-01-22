@@ -1,0 +1,1 @@
+{"name":"Local: print_tree_preorder_1","url":"f:\\Data Structure\\week 5\\print_tree_preorder_1.cpp","tests":[{"id":1753986343281,"input":"10 20 30 40 -1 50 60 -1 -1 -1 -1 -1 -1 ","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Data Structure\\week 5\\print_tree_preorder_1.cpp","group":"local","local":true}
